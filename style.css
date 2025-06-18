@@ -1,0 +1,329 @@
+body {
+  padding: 0;
+  margin: 0;
+  font-family: Helvetica;
+  position: relative;
+  min-height: 100vh;
+  background: url('images/map-blur.png') no-repeat center center fixed;
+  background-size: cover;
+  overflow-x: hidden;
+}
+
+/* Full-page blur effect */
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: inherit;
+  backdrop-filter: blur(5px);
+  z-index: -1;
+}
+
+/*=====Home-Page modifications=====*/
+#header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 500;
+  width: 100%;
+  height: 80px;
+  background-image: url('images/wood-bg.png');
+  background-repeat: repeat-x;
+}
+
+#header img {
+  display: block;
+  margin: auto;
+  height: 70%;
+  padding-top: 15px;
+}
+
+/*=====Top Tab modifications=====*/
+#tabs-top {
+  position: fixed;
+  top: 80px;
+  left: 0;
+  z-index: 500;
+  width: 100%;
+  height: 40px;
+  background-color: darkgreen;
+}
+
+#tabs-top a {
+  float: left;
+  display: block;
+  width: 33%;
+  height: 35px;
+  font-weight: 700;
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  padding-top: 12px;
+}
+
+/*=====Main-Home modifications=====*/
+#main-home {
+  margin-top: 120px;
+}
+
+/*=====Tabs-Bottom modifications=====*/
+#tabs-bottom {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  z-index: 500;
+  width: 100%;
+  height: 40px;
+  background-color: forestgreen;
+}
+
+#tabs-bottom a {
+  float: left;
+  display: block;
+  width: 50%;
+  height: 35px;
+  font-weight: 700;
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  padding-top: 12px;
+}
+
+/*=====MAin modifications=====**/
+#main {
+ margin-top: 119px;
+   
+}
+
+#content {
+  padding-top: 1px;
+  padding-bottom: 50px;
+}
+
+/*=====Info-box modifications=====**/
+a.info-box {
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.8);
+  width: 90%;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: auto;
+  margin-top: 12px;
+  padding: 1px;
+}
+
+info-box img {
+  height: 70px;
+  margin: 10px;
+  float: right;
+}
+
+.info-box h3 {
+  padding: 0;
+  margin-bottom: 0;
+  width: 90%;
+  color: #572800;
+}
+
+.info-box p {
+  margin: 0;
+  padding: 0;
+  width: 90%;
+  color: #131313;
+}
+
+.info-box img.right {
+  float: right;
+  margin-top: 25px;
+  height: 40px;
+  margin-left: 10px;
+}
+
+/*=====info-box-full modifications=====*/
+#info-box-full {
+  background: rgba(255, 255, 255, 0.8);
+  width: 90%;
+  display: block;
+  margin: auto;
+  margin-top: 12px;
+  padding: 10px;
+}
+
+#info-box-full img {
+  width: 100%;
+}
+
+#info-box-full h3 {
+  text-align: center;
+}
+
+/*===== gemsbok-modifications=====*/
+#gemsbok {
+  background: rgba(255, 255, 255, 0.8);
+  width: 90%;
+  display: block;
+  margin: auto;
+  margin-top: 12px;
+  padding: 10px;
+}
+
+#gemsbok img {
+  width: 100%;
+}
+
+#gemsbok h3 {
+  text-align: center;
+}
+
+/*===== giraffe-modifications=====*/
+#giraffe {
+  background: rgba(255, 255, 255, 0.8);
+  width: 90%;
+  display: block;
+  margin: auto;
+  margin-top: 12px;
+  padding: 10px;
+}
+
+#giraffe h3 {
+  text-align: center;
+}
+
+/*===== gorilla-modifications=====*/
+#gorilla {
+  background: rgba(255, 255, 255, 0.8);
+  width: 90%;
+  display: block;
+  margin: auto;
+  margin-top: 12px;
+  padding: 10px;
+}
+
+#gorilla h3 {
+  text-align: center;
+}
+
+/*===== koala-modifications=====*/
+#koala {
+  background: rgba(255, 255, 255, 0.8);
+  width: 90%;
+  display: block;
+  margin: auto;
+  margin-top: 12px;
+  padding: 10px;
+}
+
+#koala h3 {
+  text-align: center;
+}
+
+/*===== lion-modifications=====*/
+#Lion {
+  background: rgba(255, 255, 255, 0.8);
+  width: 90%;
+  display: block;
+  margin: auto;
+  margin-top: 12px;
+  padding: 10px;
+}
+
+#Lion h3 {
+  text-align: center;
+}
+
+/*===== monkey-modifications=====*/
+#monkey {
+  background: rgba(255, 255, 255, 0.8);
+  width: 90%;
+  display: block;
+  margin: auto;
+  margin-top: 12px;
+  padding: 10px;
+}
+
+#monkey h3 {
+  text-align: center;
+}
+
+/*===== pandas-modifications=====*/
+#pandas {
+  background: rgba(255, 255, 255, 0.8);
+  width: 90%;
+  display: block;
+  margin: auto;
+  margin-top: 12px;
+  padding: 10px;
+}
+
+#pandas h3 {
+  text-align: center;
+}
+
+/*===== warthog-modifications=====*/
+#warthog {
+  background: rgba(255, 255, 255, 0.8);
+  width: 90%;
+  display: block;
+  margin: auto;
+  margin-top: 12px;
+  padding: 10px;
+}
+
+#warthog h3 {
+  text-align: center;
+}
+
+/*===== weather-modifications=====*/
+img.info-box-weather-icon {
+  height: 30px;
+  width: 30px !important;
+  margin: 10px;
+  float: left;
+}
+
+h1.info-box-weather-icon {
+  font-size: 65px;
+  font-weight: 200;
+  padding: 0;
+  margin: 0;
+}
+
+table {
+  width: 100%;
+}
+
+td {
+  border-top: 1px solid #131313;
+}
+
+/*===== form-modifications=====*/
+input {
+  width: 100%;
+  height: 25px;
+  margin: 12px 0;
+  border: 1px solid #929292;
+}
+
+textarea {
+  width: 100%;
+  height: 25px;
+  margin: 12px 0;
+  border: 1px solid #929292;
+}
+
+.button {
+  display: block;
+  background-color: forestgreen;
+  text-decoration: none;
+  text-align: center;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 12px 0;
+  padding: 8px 0;
+}
